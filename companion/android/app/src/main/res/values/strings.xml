@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_voice_short">Talk to Aaiyra</string>
+    <string name="shortcut_voice_long">Start Aaiyra Voice Session</string>
+    <string name="shortcut_qr_short">Quick Connect</string>
+    <string name="shortcut_qr_long">Scan Aaiyra PC QR Code</string>
+</resources>

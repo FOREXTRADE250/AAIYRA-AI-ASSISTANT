@@ -1,0 +1,6 @@
+{
+  "name": "Aaiyra AI Assistant",
+  "description": "Personal real-time voice AI assistant for Prince across Windows PC and Android, made by sudhanshu.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

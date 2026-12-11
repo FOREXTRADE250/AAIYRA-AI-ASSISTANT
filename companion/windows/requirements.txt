@@ -1,0 +1,10 @@
+websockets>=13.0
+mss>=9.0.1
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+psutil>=6.0.0
+pillow>=10.4.0
+pytesseract>=0.3.13
+opencv-python>=4.10.0
+pystray>=0.19.5
+qrcode>=7.4.2

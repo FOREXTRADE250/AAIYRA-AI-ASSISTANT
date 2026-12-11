@@ -1,0 +1,129 @@
+{
+  "settings": {
+    "voiceName": "Zephyr",
+    "language": "Hinglish",
+    "emotion": "Happy",
+    "wakeWordEnabled": false,
+    "proactiveMode": true,
+    "memoryEnabled": true,
+    "confirmSensitiveActions": true,
+    "requireNewDeviceApproval": true,
+    "autoRestoreSession": true,
+    "quickShortcut": "Ctrl+Shift+A",
+    "marketCurrency": "INR"
+  },
+  "memories": [
+    {
+      "id": "mem-owner",
+      "category": "Personal",
+      "content": "Owner name is Prince. Preferred developer credit: Made by sudhanshu.",
+      "approved": true,
+      "createdAt": "2026-12-11T18:50:48.684Z",
+      "updatedAt": "2026-12-11T18:50:48.685Z"
+    },
+    {
+      "id": "mem-lang",
+      "category": "Preference",
+      "content": "Prince prefers natural Hinglish (Hindi + English) conversational style with witty humor.",
+      "approved": true,
+      "createdAt": "2026-12-11T18:50:48.685Z",
+      "updatedAt": "2026-12-11T18:50:48.685Z"
+    }
+  ],
+  "conversations": [],
+  "contacts": [],
+  "alerts": [],
+  "pairedDevices": [],
+  "pairingHistory": [
+    {
+      "id": "ph-526e1cd6",
+      "timestamp": "2026-12-11T19:03:58.690Z",
+      "deviceName": "Test Pixel 9 Pro",
+      "platform": "android",
+      "connectionType": "Local Wi-Fi",
+      "status": "Revoked",
+      "detail": "Access revoked for Test Pixel 9 Pro"
+    },
+    {
+      "id": "ph-ffccae3c",
+      "timestamp": "2026-12-11T19:03:58.632Z",
+      "deviceName": "Test Pixel 9 Pro",
+      "platform": "android",
+      "connectionType": "Local Wi-Fi",
+      "status": "Approved",
+      "detail": "Paired via Aaiyra Quick Connect QR"
+    }
+  ],
+  "connectionLogs": [
+    {
+      "id": "log-5cc68cc0",
+      "timestamp": "2026-12-11T19:03:58.788Z",
+      "source": "Server",
+      "event": "Companion Downloaded",
+      "detail": "Downloaded android companion package."
+    },
+    {
+      "id": "log-65fef690",
+      "timestamp": "2026-12-11T19:03:58.724Z",
+      "source": "Server",
+      "event": "Companion Downloaded",
+      "detail": "Downloaded windows companion package."
+    },
+    {
+      "id": "log-8b7119cc",
+      "timestamp": "2026-12-11T19:03:58.691Z",
+      "source": "Security",
+      "event": "Device Revoked",
+      "detail": "Access revoked for device android-9beb42b2."
+    },
+    {
+      "id": "log-dd8b02ce",
+      "timestamp": "2026-12-11T19:03:58.686Z",
+      "source": "Android Phone",
+      "event": "Disconnected",
+      "detail": "Test Pixel 9 Pro closed connection (auto-reconnect window active)."
+    },
+    {
+      "id": "log-0adcd88f",
+      "timestamp": "2026-12-11T19:03:58.684Z",
+      "source": "Android Phone",
+      "event": "Disconnected",
+      "detail": "Test Pixel 9 Pro was disconnected manually."
+    },
+    {
+      "id": "log-3e0cf749",
+      "timestamp": "2026-12-11T19:03:58.646Z",
+      "source": "Android Phone",
+      "event": "Connected",
+      "detail": "Test Pixel 9 Pro joined Aaiyra Connect (Local Wi-Fi)."
+    },
+    {
+      "id": "log-44f44afc",
+      "timestamp": "2026-12-11T19:03:58.632Z",
+      "source": "Android Phone",
+      "event": "Quick Connect Approved",
+      "detail": "Test Pixel 9 Pro paired securely (Local Wi-Fi)."
+    },
+    {
+      "id": "log-bf976886",
+      "timestamp": "2026-12-11T19:03:58.627Z",
+      "source": "Security",
+      "event": "Replay Blocked",
+      "detail": "Blocked duplicate pairing attempt for session 733bff16-e16e-40d5-8d1d-d421a6966914."
+    },
+    {
+      "id": "log-86eb8bd3",
+      "timestamp": "2026-12-11T19:03:58.623Z",
+      "source": "Security",
+      "event": "Approval Requested",
+      "detail": "Test Pixel 9 Pro scanned QR code (Local Wi-Fi). Waiting for Prince’s approval."
+    },
+    {
+      "id": "log-8f480f20",
+      "timestamp": "2026-12-11T18:52:13.795Z",
+      "source": "Voice Core",
+      "event": "Live Session Started",
+      "detail": "Connected with voice Zephyr"
+    }
+  ]
+}

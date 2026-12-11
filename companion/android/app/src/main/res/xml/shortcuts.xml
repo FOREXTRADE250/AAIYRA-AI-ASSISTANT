@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="aaiyra_voice"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:shortcutShortLabel="@string/shortcut_voice_short"
+        android:shortcutLongLabel="@string/shortcut_voice_long">
+        <intent
+            android:action="com.sudhanshu.aaiyra.SHORTCUT_VOICE"
+            android:targetPackage="com.sudhanshu.aaiyra"
+            android:targetClass="com.sudhanshu.aaiyra.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="aaiyra_qr_connect"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:shortcutShortLabel="@string/shortcut_qr_short"
+        android:shortcutLongLabel="@string/shortcut_qr_long">
+        <intent
+            android:action="com.sudhanshu.aaiyra.SHORTCUT_QR"
+            android:targetPackage="com.sudhanshu.aaiyra"
+            android:targetClass="com.sudhanshu.aaiyra.MainActivity" />
+    </shortcut>
+</shortcuts>
